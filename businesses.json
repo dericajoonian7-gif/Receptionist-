@@ -1,0 +1,26 @@
+{
+  "demo-barber": {
+    "name": "Sharp Cuts Barbershop",
+    "address": "123 Main St, Springfield",
+    "phone": "555-0100",
+    "timezone": "America/New_York",
+    "staff": 2,
+    "transferNumber": "",
+    "hours": {
+      "mon": ["09:00","18:00"], "tue": ["09:00","18:00"], "wed": ["09:00","18:00"],
+      "thu": ["09:00","18:00"], "fri": ["09:00","19:00"], "sat": ["10:00","16:00"], "sun": null
+    },
+    "closedDates": ["2026-12-25","2027-01-01"],
+    "services": [
+      {"name":"Haircut","minutes":30,"price":"$30"},
+      {"name":"Beard trim","minutes":15,"price":"$15"},
+      {"name":"Haircut and beard","minutes":45,"price":"$40"}
+    ],
+    "faqs": [
+      {"q":"Do you take walk-ins?","a":"Yes, when a chair is open, but appointments get priority."},
+      {"q":"What payment do you accept?","a":"Cash and all major cards."}
+    ],
+    "policies": "Please cancel at least 2 hours ahead. Two no-shows may require a deposit.",
+    "instructions": "Friendly, relaxed tone. Never discuss discounts; offer to take a message for the owner."
+  }
+}
