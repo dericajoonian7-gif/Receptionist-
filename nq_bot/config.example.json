@@ -1,0 +1,36 @@
+{
+  "symbol": "MNQ",
+  "commission_per_side": 0.62,
+  "session": {
+    "timezone": "America/New_York",
+    "rth_open": "09:30",
+    "rth_close": "16:00",
+    "flatten_time": "15:55"
+  },
+  "strategy": {
+    "opening_range_minutes": 15,
+    "breakout_buffer_ticks": 2,
+    "ema_fast": 9,
+    "ema_slow": 21,
+    "atr_period": 14,
+    "atr_stop_mult": 1.5,
+    "min_stop_points": 8.0,
+    "max_stop_points": 60.0,
+    "reward_risk": 2.0,
+    "use_vwap_filter": true,
+    "use_ema_filter": true,
+    "one_trade_per_direction": true,
+    "last_entry_time": "15:00"
+  },
+  "risk": {
+    "risk_per_trade": 200.0,
+    "max_contracts": 5,
+    "max_daily_loss": 600.0,
+    "max_trades_per_day": 3,
+    "max_consecutive_losses": 2,
+    "daily_profit_target": null
+  },
+  "execution": {
+    "slippage_ticks": 1
+  }
+}

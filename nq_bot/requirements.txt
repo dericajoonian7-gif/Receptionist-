@@ -1,0 +1,6 @@
+numpy>=1.26
+pandas>=2.1
+# Only needed for live trading / live data via Interactive Brokers (TWS or IB Gateway):
+ib_async>=1.0
+# Dev
+pytest>=8
